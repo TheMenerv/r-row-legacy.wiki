@@ -11,11 +11,15 @@
 ## Run development server
 
 Open terminal and write `npm start`.
+
 If it cannot compile your code, you can the the error(s) on the terminal.
+
 Else the serveur start and open automatically your default browser on the developement page (http://localhost:8080).
+
 While the server running, you can modify your code and each time you save, the server is reload with your updated code.
 
 ## Compilation for production
 
 Open terminal and write `npm run build`.
+
 Now the folder `/dist`contain the production sources you can upload on your production server.
