@@ -2,4 +2,4 @@
 
 **This documentation is being written...**
 
-You can start with [Get Started](Get Started) page.
+You can start with [Get Started](Get-Started) page.
