@@ -49,7 +49,7 @@ export const getStage = () => {
   return { load, update, draw, drawUI, clean };
 }
 ```
-*See the [Stage type](##-Stage) definition.*
+*See the [Stage type](#Stage) definition.*
 
 ## Stage regsitration
 
