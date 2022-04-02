@@ -1,4 +1,4 @@
-## Stages
+## Stages functions
 
 ### `addStage(name, stage)`
 
