@@ -108,6 +108,7 @@ function() {
     clean: function(): void {},
   };
 }
+```
 
 # Types
 
