@@ -2,6 +2,7 @@ The Engine provide a stages system.
 
 Stages are like scenes on cinema. Each scene can be used to seperate each level/menu on independant structures.
 
+---
 # Usage
 
 ## Stage creation
@@ -51,6 +52,7 @@ export const getStage = () => {
 ```
 *See the [Stage type defintion](#Stage).*
 
+---
 ## Stage registration
 
 Edit the `/src/scripts/index.ts` file.
@@ -73,6 +75,7 @@ addStage("demo", DemoStage.getStage());
 
 Now you can use the demo stage nammed `demo`.
 
+---
 ## Stage switching
 
 Switch between your stages.
@@ -89,7 +92,7 @@ switchStage("demo");
 
 *Note: you can switch stage from other stage or from void if you start your game and you don't have a previous loaded stage.*
 
-
+---
 # Functions definition
 
 ## `addStage(name, stage)`
@@ -102,6 +105,7 @@ Arguments:
 - `stage`: *function that return a stage type*
   See [stage type definition](#Stage)
 
+---
 ## `switchStage(name, params?)`
 
 Switch to the stage.
@@ -112,6 +116,7 @@ Arguments:
 - `params?`: *any[]*
   The facultative parameters to transfer data from previous stage to the next stage.
 
+---
 ## `poptage(name)`
 
 Switch to the previous stage.
@@ -120,6 +125,7 @@ Arguments:
 - `data?`: *Record<string, any>*
   The facultative data to transfer from previous stage to the new stage.
 
+---
 # Types definition
 
 ## Stage
