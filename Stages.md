@@ -90,7 +90,7 @@ switchStage("demo");
 *Note: you can switch stage from other stage or from void if you start your game and you don't have a previous loaded stage.*
 
 
-# Functions
+# Functions definition
 
 ## `addStage(name, stage)`
 
@@ -110,7 +110,7 @@ function() {
 }
 ```
 
-# Types
+# Types definition
 
 ## Stage
 
