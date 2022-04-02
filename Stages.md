@@ -80,3 +80,19 @@ addStage("demo", DemoStage.getStage());
 ```
 
 Now you can use the demo stage nammed `demo`.
+
+## Stage switching
+
+Switch between your stages.
+
+First, import the function to switch between stages from engine:
+```typescript
+import { switchStage } from "./r-row";
+```
+
+Now you can switch on the `demo` stage:
+```typescript
+switchStage("demo");
+```
+
+*Note: you can switch stage from other stage or from void if you start your game and you don't have a previous loaded stage.*
