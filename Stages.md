@@ -2,6 +2,7 @@ The Engine provide a stages system.
 
 Stages are like scenes on cinema. Each scene can be used to seperate each level/menu on independant structures.
 
+# Usage
 
 ## Stage creation
 
@@ -48,16 +49,7 @@ export const getStage = () => {
   return { load, update, draw, drawUI, clean };
 }
 ```
-
-The `load` function is the first function to be executed by engine on loading stage. Your initialisation code for stage must be placed in.
-
-The `update` function is executed by engine each frame if the stage is loaded. The `dt` (delta time) represents the time (in ms) elapsed since the previous frame. Your code to update the stage state must be placed in.
-
-The `draw` function is exectued by engine each frame after the ùpdate` function. The `ctx` (game context) represents the draw context you can use for your draw code.
-
-The `drawUI` function is the same as the `draw` function, but `drawUI` is executed after `draw` and all elements drawn there will be drawn above the `draw` function.
-
-The `clean`function is executed by engine when exit this stage. This function must be use to clean memory used by the stage.
+*See the [Stage type](##-Stage) definition.*
 
 ## Stage regsitration
 
@@ -96,3 +88,47 @@ switchStage("demo");
 ```
 
 *Note: you can switch stage from other stage or from void if you start your game and you don't have a previous loaded stage.*
+
+
+# Functions
+
+## `addStage(name, stage)`
+
+Arguments:
+- `name`: *string*
+  Define the stage's name.
+- `stage`:
+```typescript
+function() {
+  return {
+    load: function(): void {},
+    update: function(dt: number): void {},
+    draw: function(ctx: CanvasRenderingContext2D): void {},
+    drawUI: function(ctx: CanvasRenderingContext2D): void {},
+    clean: function(): void {},
+  };
+}
+
+# Types
+
+## Stage
+
+```typescript
+{
+  load: (data?: Record<string, any>) => void;
+  update: (dt: number) => void;
+  draw: (ctx: CanvasRenderingContext2D) => void;
+  drawUI: (ctx: CanvasRenderingContext2D) => void;
+  clean: () => void;
+}
+```
+
+The `load` function is the first function to be executed by engine on loading stage. It used for stage initialisation. It can receive data from previous stage with the `data` parameter.
+
+The `update` function is executed by engine each frame if the stage is loaded. The `dt` (delta time) represents the time (in ms) elapsed since the previous frame. It contain the code to update the stage state.
+
+The `draw` function is exectued by engine each frame after the `update` function. The `ctx` (game context) represents the draw context that used for drawing on canvas.
+
+The `drawUI` function is the same as the `draw` function, but `drawUI` is executed after `draw` and all elements drawn there will be drawn above the `draw` function.
+
+The `clean`function is executed by engine when exit stage. This function used to clean memory before exit the stage.
