@@ -51,7 +51,7 @@ export const getStage = () => {
 ```
 *See the [Stage type defintion](#Stage).*
 
-## Stage regsitration
+## Stage registration
 
 Edit the `/src/scripts/index.ts` file.
 
