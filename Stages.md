@@ -49,7 +49,7 @@ export const getStage = () => {
   return { load, update, draw, drawUI, clean };
 }
 ```
-*See the [Stage type](#Stage) definition.*
+*See the [Stage type defintion](#Stage).*
 
 ## Stage regsitration
 
@@ -94,21 +94,31 @@ switchStage("demo");
 
 ## `addStage(name, stage)`
 
+Register a stage.
+
 Arguments:
 - `name`: *string*
   Define the stage's name.
-- `stage`:
-```typescript
-function() {
-  return {
-    load: function(): void {},
-    update: function(dt: number): void {},
-    draw: function(ctx: CanvasRenderingContext2D): void {},
-    drawUI: function(ctx: CanvasRenderingContext2D): void {},
-    clean: function(): void {},
-  };
-}
-```
+- `stage`: *function that return a stage type*
+  See [stage type definition](#Stage)
+
+## `switchStage(name, params?)`
+
+Switch to the stage.
+
+Arguments:
+- `name`: *string*
+  The stage's name to be loaded.
+- `params?`: *any[]*
+  The facultative parameters to transfer data from previous stage to the next stage.
+
+## `poptage(name)`
+
+Switch to the previous stage.
+
+Arguments:
+- `data?`: *Record<string, any>*
+  The facultative data to transfer from previous stage to the new stage.
 
 # Types definition
 
