@@ -99,11 +99,13 @@ switchStage("demo");
 
 Register a stage.
 
-Arguments:
+**Arguments:**
 - `name`: *string*
   Define the stage's name.
 - `stage`: *function that return a stage type*
   See [stage type definition](#Stage)
+
+**Return:** *Void*
 
 ---
 ## `switchStage(name, params?)`
@@ -116,6 +118,8 @@ Arguments:
 - `params?`: *any[]*
   The facultative parameters to transfer data from previous stage to the next stage.
 
+**Return:** *Void*
+
 ---
 ## `poptage(name)`
 
@@ -124,6 +128,8 @@ Switch to the previous stage.
 Arguments:
 - `data?`: *Record<string, any>*
   The facultative data to transfer from previous stage to the new stage.
+
+**Return:** *Void*
 
 ---
 # Types definition
