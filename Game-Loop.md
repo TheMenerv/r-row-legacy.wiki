@@ -9,3 +9,31 @@ Everything starts from the `/src/script/index.ts` file. *([See more information]
 4. After, he run `draw` code to draw the game elements each frame.
 5. And he run `drawUI` code to draw the UI layer above the previous drawn elements.
 6. The engine repeat the loop from step 3 until the end of the game.
+
+---
+# Function definition
+
+## `startGameLoop()`
+
+Start the game loop.
+
+*Return:* **Void**
+
+---
+## `addUpdatableToGameLoop(updatable)`
+
+---
+# Types definition
+
+## `Updatable`
+
+```typescript
+{
+  update: (dt: number) => void;
+  order: number;
+  forced?: boolean;
+}
+```
+
+- `update` is the function will be run each frame on update step of game loop.
+- `order` is a number to prioritize the execution of the updates function. An smaller order will be executed first.
