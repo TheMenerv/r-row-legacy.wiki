@@ -1,5 +1,3 @@
-# Canvas
-
 The engine provide an automatic canvas system.
 
 The canvas is the surface where the game is drawn.
