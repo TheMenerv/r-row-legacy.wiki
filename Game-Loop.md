@@ -22,6 +22,63 @@ Start the game loop.
 ---
 ## `addUpdatableToGameLoop(updatable)`
 
+Add your function to the update step on the game loop.
+
+**Arguments:**
+- `updatable`: *Updatable* See [Updatable type](#Updatable)
+
+**Return:** *Void*
+
+---
+## `removeUpdatableToGameLoop(updatable)`
+
+Remove your function to the update step on the game loop.
+
+**Arguments:**
+- `updatable`: *Updatable* See [Updatable type](#Updatable)
+
+**Return:** *Void*
+
+---
+## `addDrawableToGameLoop(drawable)`
+
+Add your function to the draw step on the game loop.
+
+**Arguments:**
+- `drawable`: *Drawable* See [Drawable type](#Drawable)
+
+**Return:** *Void*
+
+---
+## `removeDrawableToGameLoop(drawable)`
+
+Remove your function to the draw step on the game loop.
+
+**Arguments:**
+- `drawable`: *Drawable* See [Drawable type](#Drawable)
+
+**Return:** *Void*
+
+---
+## `addUIDrawableToGameLoop(drawable)`
+
+Add your function to the drawUI step on the game loop.
+
+**Arguments:**
+- `drawable`: *Drawable* See [Drawable type](#Drawable)
+
+**Return:** *Void*
+
+---
+## `removeUIDrawableToGameLoop(drawable)`
+
+Remove your function to the drawUI step on the game loop.
+
+**Arguments:**
+- `drawable`: *Drawable* See [Drawable type](#Drawable)
+
+**Return:** *Void*
+
 ---
 # Types definition
 
