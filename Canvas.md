@@ -58,21 +58,21 @@ Draw the game in fullscreen.
 
 ## `canvas`
 
-It is the same value that is returned by [`getCanvas()`](#getCanvas).
+This is the same value that is returned by [`getCanvas()`](#getCanvas).
 
 **Type:** *[HTMLCanvasElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement)*
 
 ---
 ## `context`
 
-It is the same value that is returned by [`getContext()`](#getContext).
+This is the same value that is returned by [`getContext()`](#getContext).
 
 **Type:** *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)*
 
 ---
 ## `gameScale`
 
-It is the scalling that the engine automatically applied to your game if you enable `fullscreen` on the `/src/config.json` file.
+This is the scalling that the engine automatically applied to your game if you enable `fullscreen` on the `/src/config.json` file.
 
 **Type:** *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)*
 
@@ -80,7 +80,7 @@ It is the scalling that the engine automatically applied to your game if you ena
 ---
 ## `WIDTH`
 
-It is the width size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
+This is the width size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
 
 **Type:** *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)*
 
@@ -88,6 +88,6 @@ It is the width size of the game canvas base resolution. It not include the [aut
 ---
 ## `HEIGHT`
 
-It is the height size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
+This is the height size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
 
 **Type:** *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)*
