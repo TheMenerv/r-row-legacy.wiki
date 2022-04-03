@@ -31,9 +31,21 @@ Start the game loop.
 {
   update: (dt: number) => void;
   order: number;
-  forced?: boolean;
 }
 ```
 
 - `update` is the function will be run each frame on update step of game loop.
 - `order` is a number to prioritize the execution of the updates function. An smaller order will be executed first.
+
+---
+## `Drawable`
+
+```typescript
+{
+  draw: (ctx: CanvasRenderingContext2D) => void;
+  order: number;
+}
+```
+
+- `draw` is the function will be run each frame on draw step of game loop.
+- `order` is a number to prioritize the execution of the draw function. An smaller order will be draw first.
