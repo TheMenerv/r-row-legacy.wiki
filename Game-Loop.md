@@ -80,6 +80,15 @@ Remove your function to the drawUI step on the game loop.
 **Return:** *Void*
 
 ---
+# Attributes definition
+
+## `dt`
+
+This is the time elapsed since the previous frame in milliseconds
+
+**Type:** [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+
+---
 # Types definition
 
 ## `Updatable`
