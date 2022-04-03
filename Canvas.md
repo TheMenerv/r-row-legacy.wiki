@@ -60,14 +60,14 @@ Draw the game in fullscreen.
 
 ## `canvas`
 
-It is the same value that is returned by [`getCanvas()`](#getCanvas()).
+It is the same value that is returned by [`getCanvas()`](#getCanvas).
 
 **Type:** *[HTMLCanvasElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement)*
 
 ---
 ## `context`
 
-It is the same value that is returned by [`getContext()`](#getContext()).
+It is the same value that is returned by [`getContext()`](#getContext).
 
 **Type:** *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)*
 
