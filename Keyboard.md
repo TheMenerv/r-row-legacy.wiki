@@ -1,4 +1,4 @@
-The engine provide a simple but powered keyboard management system.
+The engine provide a simple but powered keyboard managment system.
 
 ---
 # Usage
