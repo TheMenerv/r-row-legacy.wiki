@@ -3,7 +3,7 @@ Logger is a small set of functions to trace any information on the terminal in d
 ---
 # Functions defintion
 
-## `logger.debug(message: string, ...supportingDetails: any[])`
+## `logger.debug(message, ...supportingDetails)`
 
 Write a debug information in terminal.
 
@@ -14,7 +14,7 @@ Write a debug information in terminal.
 **Return:** *Void*
 
 ---
-## `logger.info(message: string, ...supportingDetails: any[])`
+## `logger.info(message, ...supportingDetails)`
 
 Write a info information in terminal.
 
@@ -36,7 +36,7 @@ Write a warn information in terminal.
 **Return:** *Void*
 
 ---
-## `logger.error(message: string, ...supportingDetails: any[])`
+## `logger.error(message, ...supportingDetails)`
 
 Write a error information in terminal.
 
