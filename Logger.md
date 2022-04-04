@@ -25,7 +25,7 @@ Write a info information in terminal.
 **Return:** *Void*
 
 ---
-## `logger.warn(message: string, ...supportingDetails: any[])`
+## `logger.warn(message, ...supportingDetails)`
 
 Write a warn information in terminal.
 
