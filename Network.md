@@ -19,7 +19,7 @@ Get the socket object.
 **Return:** *[Socket](https://socket.io/docs/v4/typescript/#types-for-the-client)* A socket object.
 
 ---
-## `setServerURL(url: string)`
+## `setServerURL(url)`
 
 Set the URL of your server.
 
