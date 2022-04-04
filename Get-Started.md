@@ -12,7 +12,7 @@
 
 Open terminal and write `npm start`.
 
-If it cannot compile your code, you can the the error(s) on the terminal.
+If it cannot compile your code, you can see the error(s) on the terminal.
 
 Else the serveur start and open automatically your default browser on the developement page (http://localhost:8080).
 
