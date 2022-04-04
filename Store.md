@@ -13,7 +13,7 @@ const images = [
 ];
 
 const sounds = [
-  { name: "carImage", url: mySound },
+  { name: "carSound", url: mySound },
 ];
 
 const fonts = [
