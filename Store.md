@@ -23,7 +23,19 @@ const fonts = [
 
 Now the engine can load all assets:
 ```typescript
+import { loadAssets } from "./r-row";
+
 await loadAssets(images, sounds, fonts);
+```
+
+Finaly we can get the assets:
+```typescript
+import { getStore } from "./r-row";
+
+const store = getStore();
+const carImage = store.images["carImage"];
+const carSound = store.sounds["carSound"];
+// Roboto font is accessible in web document 
 ```
 
 ---
