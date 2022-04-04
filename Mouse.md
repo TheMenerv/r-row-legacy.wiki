@@ -10,7 +10,7 @@ Get the mouse object.
 **Return:** *[Mouse](#Mouse)*
 
 ---
-## `mouseRecCollision(x: number, y: number, width: number, height: number)`
+## `mouseRecCollision(x, y, width, height)`
 
 Check if mouse collide with a rectangle object given in parameter.
 
@@ -23,7 +23,7 @@ Check if mouse collide with a rectangle object given in parameter.
 **Return:** [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) `true`if the mouse collide with the rectangle.
 
 ---
-## `setCursor(image: string, offset: { x: number, y: number } | number)`
+## `setCursor(image, offset)`
 
 Apply a sprite for the mouse cursor.
 
