@@ -1,3 +1,50 @@
+# Functions definition
+
+## `createSpriteSheet(image, animations, frame)`
+
+Create a Sprite Sheet object.
+
+**Arguments:**
+- `image` *string* The image name in the store.
+- `animations` *Record<string, animation>* The list of animations.
+- `frame` *{ width: number, height: number }* The `width` and the `height` size of the sub-sprite in pixel.
+
+**Return:** *Void*
+
+---
+## `drawSpriteSheet(ctx, spriteSheet)`
+
+Draw the given sprite sheet.
+
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context.
+- `spriteSheet` *[SpriteSheet](#SpriteSheet)* The sprite sheet to be drawn.
+
+**Return:** *Void*
+
+---
+## `setAnimation(spriteSheet, animation)`
+
+Change the current animation of the sprite sheet.
+
+**Arguments:**
+- `spriteSheet` *[SpriteSheet](#SpriteSheet)* The sprite sheet affected.
+- `animation` *string* The name of the animation will be played.
+
+**Return:** *Void*
+
+---
+## `updateSpriteSheet(dt, spriteSheet)`
+
+Update the given sprite sheet state.
+
+**Arguments:**
+- `dt` *number* The delta time provided by the engine.
+- `spriteSheet` *[SpriteSheet](#SpriteSheet)* The sprite sheet to update.
+
+**Return:** *Void*
+
+---
 # Types definition
 
 ## Animation
@@ -20,7 +67,7 @@
 ---
 ## SpriteSheet
 
-SpriteSheet extends from [Sprite](Sprite#Sprite)
+**SpriteSheet extends from [Sprite](Sprite#Sprite)**
 
 ```typescript
 {
