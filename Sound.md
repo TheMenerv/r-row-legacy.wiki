@@ -1,3 +1,6 @@
+To load sounds, read the [Store](Store) manual.
+
+---
 # Functions definition
 
 ## `destroyAllSounds()`
