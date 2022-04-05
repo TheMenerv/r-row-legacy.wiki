@@ -76,8 +76,6 @@ Stop the given sound __without__ maintaining the time position of the playback.
 }
 ```
 
-`name` is the name of sound. It will be used to locate sound in store.
-
-`sound` is the loaded sound object.
-
-`state` indicate the sound state.
+- `name` is the name of sound. It will be used to locate sound in store.
+- `sound` is the loaded sound object.
+- `state` indicate the sound state.
