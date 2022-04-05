@@ -2,7 +2,7 @@ The engine provide a primitive.
 
 # Vector2
 
-Vector2 is a data structure tha contain two number value.
+Vector2 is a data structure that contain two number value.
 
 ```typescript
 {
