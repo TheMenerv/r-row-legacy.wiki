@@ -1,5 +1,17 @@
 The engine provide a primitive.
 
+# Vector2
+
+Vector2 is a data structure tha contain two number value.
+
+```typescript
+{
+  x: number,
+  y: number
+}
+```
+
+---
 # Rounded Rectangle
 
 Draw a rounded rectangle.
