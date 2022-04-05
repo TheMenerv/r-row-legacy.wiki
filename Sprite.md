@@ -3,6 +3,24 @@ To load image, read the [Store](Store) manual.
 ---
 # Functions definitions
 
+## `createSprite(image)`
+
+Create a sprite object.
+
+**Arguments:**
+- `image` *string* The name of the loaded image in the store.
+
+**Return:** *[Sprite](#Sprite)*
+
+---
+## `drawSprite(ctx, sprite)`
+
+Draw the given sprite.
+
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)*
+- `sprite` *[Sprite](#Sprite)*
+
 ---
 # Types definition
 
