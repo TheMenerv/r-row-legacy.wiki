@@ -12,3 +12,5 @@ Draw text in a custom way.
 - `color` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* Text color.
 - `position` *"right" | "center" | "left"* Horizontal text alignment (`center` by default)
 - `font` * { name: string, size: string }* Name and size of the font. (Size in css style like `1em`, `10px`, etc...)
+
+**Return:** *Void*
