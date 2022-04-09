@@ -38,7 +38,7 @@ Destroy given clickable.
 
 Get all clickable previously created.
 
-**Return:** *Record<string, [Clickable](#Clickable)*
+**Return:** *Record<string, [Clickable](#Clickable)>*
 
 ---
 ## `getClickable(name)`
