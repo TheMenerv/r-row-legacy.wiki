@@ -34,7 +34,7 @@ Destroy given clickable.
 **Return:** *Void*
 
 ---
-## `getAllClickable()`
+## `getAllClickables()`
 
 Get all clickable previously created.
 
