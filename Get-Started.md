@@ -23,3 +23,31 @@ While the server running, you can modify your code and each time you save, the s
 Open terminal and write `npm run build`.
 
 Now the folder `/dist`contain the production sources you can upload on your production server.
+
+# Explore the documentation
+
+- [Canvas](Canvas)
+- [Game Loop](Game-Loop)
+- [Network](Network)
+- Devices
+  - [Keyboard](Keyboard)
+  - [Mouse](Mouse)
+- [Stages](Stages)
+- Assets
+  - [Store](Store)
+  - [Sound](Sound)
+  - [Sprite](Sprite)
+  - [Sprite Sheet](Sprite-Sheet)
+- [Random](Random)
+- UI
+  - [Button](Button)
+  - [Clickable](Clickable)
+  - [Input Field](Input-Field)
+  - [9-Slice](9-Slice)
+- [Primitives](Primitives)
+- [Text](Text)
+- Utils
+  - [Logger](Logger)
+
+
+[Credits](Credits)
