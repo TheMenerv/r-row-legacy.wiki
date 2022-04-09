@@ -20,7 +20,7 @@
   - [Button](Button)
   - [Clickable](Clickable)
   - [Input Field](Input-Field)
-  - [Nine Slice](Nine-Slice)
+  - [9-Slice](9-Slice)
 - Primitives
   - [Rounded Rectangle](Rounded-Rectangle)
 - Utils
