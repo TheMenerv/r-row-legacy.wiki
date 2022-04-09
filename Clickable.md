@@ -17,7 +17,7 @@ Create a clickable.
 **Return:** *[Clickable](#Clickable)*
 
 ---
-## `destroyAllClickable()`
+## `destroyAllClickables()`
 
 Destroy all clickable objects that previous created.
 
