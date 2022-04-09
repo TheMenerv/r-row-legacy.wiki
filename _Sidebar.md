@@ -21,8 +21,8 @@
   - [Clickable](Clickable)
   - [Input Field](Input-Field)
   - [9-Slice](9-Slice)
-- Primitives
-  - [Rounded Rectangle](Rounded-Rectangle)
+- [Primitives](Primitives)
+- [Text](Text)
 - Utils
   - [Logger](Logger)
 
