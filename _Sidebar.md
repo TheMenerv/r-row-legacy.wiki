@@ -1,5 +1,8 @@
 # Documentation Tree
-- [Get Started](Get-Started)
+
+[Get Started](Get-Started)
+
+
 - [Canvas](Canvas)
 - [Game Loop](Game-Loop)
 - [Network](Network)
@@ -22,3 +25,6 @@
   - [Rounded Rectangle](Rounded-Rectangle)
 - Utils
   - [Logger](Logger)
+
+
+[Credits](Credits)
