@@ -9,7 +9,7 @@
 - Devices
   - [Keyboard](Keyboard)
   - [Mouse](Mouse)
-- [Stage](Stage)
+- [Stages](Stages)
 - Assets
   - [Store](Store)
   - [Sound](Sound)
