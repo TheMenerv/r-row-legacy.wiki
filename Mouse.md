@@ -1,4 +1,4 @@
-The engine provide a simple but powered mouse managment system.
+The engine provide a simple but powerful mouse managment system.
 
 ---
 # Functions definition
@@ -29,7 +29,7 @@ Apply a sprite for the mouse cursor.
 
 **Arguments:**
 - `image` *string* The name of the loaded sprite *(See [Sprite](Sprite) for more information)*
-- `offset` *{ x: number, y: number } | number* Add offset for adjust the position of the cursor image. A *number* will apply a same value to `x` and `y` offset.
+- `offset` *{ x: number, y: number } | number* Add offset to adjust the cursor image position. A *number* will apply an identical value to `x` and `y` offset.
 
 ---
 # Types definition
