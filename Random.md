@@ -1,6 +1,6 @@
 The engine use a random generator with seed capabilities.
 
-He use [random-seed](https://github.com/skratchdot/random-seed) module.
+It is using a [random-seed](https://github.com/skratchdot/random-seed) module.
 
 ---
 # Functions definition
