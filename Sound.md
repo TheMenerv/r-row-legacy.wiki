@@ -12,7 +12,7 @@ Remove all sounds in memory. The removed sounds must be reloaded to be played.
 ---
 ## `destroySound(sound)`
 
-Remove given sound in memory. This sound cannot be playing before reload it.
+Remove given sound in memory. This sound cannot be played before reload it.
 
 **Arguments:**
 - `sound` *[Sound](#Sound)*
@@ -22,14 +22,14 @@ Remove given sound in memory. This sound cannot be playing before reload it.
 ---
 ## `pauseAllSounds()`
 
-Stop all playing sounds __with__ maintaining the time position of the playback.
+Stop all playing sounds __while__ maintaining the time position of the playback.
 
 **Return:** *Void*
 
 ---
 ## `pauseSound(sound)`
 
-Stop the given sound __with__ maintaining the time position of the playback.
+Stop the given sound __while__ maintaining the time position of the playback.
 
 **Arguments:**
 - `sound` *[Sound](#Sound)*
@@ -76,6 +76,6 @@ Stop the given sound __without__ maintaining the time position of the playback.
 }
 ```
 
-- `name` is the name of sound. It will be used to locate sound in store.
+- `name` is the sound name. It will be used to locate sound in store.
 - `sound` is the loaded sound object.
 - `state` indicate the sound state.
