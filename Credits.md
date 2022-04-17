@@ -1,8 +1,9 @@
-# A special thank's to contributors
+# A special thanks to contributors
 
-- [Adrien Barron](https://twitter.com/BaronAdri) for help me to improve my code and learn me a lot of tips on TypeScript.
-- [Animapix](https://animapix.itch.io/) for give me a R-ROW logo.
+- [Adrien Barron](https://twitter.com/BaronAdri) for his help to improve my code and learning a lot of tips on TypeScript.
+- [Animapix](https://animapix.itch.io/) for having me a R-ROW logo.
+- [Warech]() for correcting the documentation.
 
-# Thank's for the supports
+# Thanks for the support
 
 [Kaïros](https://kayrosgames.itch.io/), [Raldock](https://raldock.itch.io/), [Raphytator](https://raphytator.itch.io/)
