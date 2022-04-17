@@ -2,7 +2,7 @@
 
 - [Adrien Barron](https://twitter.com/BaronAdri) for his help to improve my code and learning a lot of tips on TypeScript.
 - [Animapix](https://animapix.itch.io/) for having me a R-ROW logo.
-- [Warech]() for correcting the documentation.
+- [Warech](https://www.twitch.tv/warech) for correcting the documentation.
 
 # Thanks for the support
 
