@@ -14,9 +14,9 @@ Open terminal and write `npm start`.
 
 If it cannot compile your code, you can see the error(s) on the terminal.
 
-Else the serveur start and open automatically your default browser on the developement page (http://localhost:8080).
+Else the server start and open automatically your default browser on the developement page (http://localhost:8080).
 
-While the server running, you can modify your code and each time you save, the server will reload with your updated code and refresh your browser.
+While the server is running, you can modify your code and each time you will save, the server will reload with your updated code and refresh your browser.
 
 ## Compilation for production
 
