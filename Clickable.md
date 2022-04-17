@@ -1,4 +1,4 @@
-Clicakble is an object to be attached on a game object. It will add to it a clickable functionnality like a button.
+Clicakble is an object to be attached on a game object. It will add it to a clickable functionnality like a button.
 
 ---
 # Functions definition
@@ -8,7 +8,7 @@ Clicakble is an object to be attached on a game object. It will add to it a clic
 Create a clickable.
 
 **Arguments:**
-- `name` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* The name of the clickable.
+- `name` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* The clickable's name.
 - `x` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position of the clickable in pixels.
 - `y` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position of the clickable in pixels.
 - `width` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The width size of the clickable in pixels.
@@ -19,7 +19,7 @@ Create a clickable.
 ---
 ## `destroyAllClickables()`
 
-Destroy all clickable objects that previous created.
+Destroy all clickable objects that were previously created.
 
 **Returns:** *Void*
 
