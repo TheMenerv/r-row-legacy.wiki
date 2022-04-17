@@ -1,4 +1,4 @@
-Logger is a small set of functions to trace any information on the terminal in development environment. All trace was deleted if you change to production environment.
+Logger is a small set of functions to trace any information on the terminal in development environment. All traces were deleted if you changed to a production environment.
 
 ---
 # Functions defintion
@@ -16,10 +16,10 @@ Write a debug information in terminal.
 ---
 ## `logger.info(message, ...supportingDetails)`
 
-Write a info information in terminal.
+Write a "info" information in terminal.
 
 **Arguments:**
-- `message`: *string* Message that you want write.
+- `message`: *string* Message that you want to write.
 - `...supportingDetails`: *any[]* Array of what you want to write.
 
 **Return:** *Void*
@@ -30,7 +30,7 @@ Write a info information in terminal.
 Write a warn information in terminal.
 
 **Arguments:**
-- `message`: *string* Message that you want write.
+- `message`: *string* Message that you want to write.
 - `...supportingDetails`: *any[]* Array of what you want to write.
 
 **Return:** *Void*
