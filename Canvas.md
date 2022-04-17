@@ -80,7 +80,7 @@ This is the scalling that the engine automatically applied to your game if you e
 ---
 ## `WIDTH`
 
-This is the width size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
+This is the width size of the game canvas base resolution. It does not include the [automatic game scale](#gameScale).
 
 **Type:** *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)*
 
@@ -88,6 +88,6 @@ This is the width size of the game canvas base resolution. It not include the [a
 ---
 ## `HEIGHT`
 
-This is the height size of the game canvas base resolution. It not include the [automatic game scale](#gameScale).
+This is the height size of the game canvas base resolution. It does not include the [automatic game scale](#gameScale).
 
 **Type:** *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)*
