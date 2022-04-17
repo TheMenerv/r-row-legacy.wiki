@@ -5,7 +5,7 @@
 Create a button.
 
 **Arguments:**
-- `name` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* The name of the button.
+- `name` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* The button's name.
 - `x` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position of the button in pixels.
 - `y` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position of the button in pixels.
 - `text?` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* The text to write on the button.
@@ -15,7 +15,7 @@ Create a button.
 ---
 ## `destroyAllButtons()`
 
-Destroy all buttons that previously created.
+Destroy all buttons that were previously created.
 
 **Return:** *Void*
 
@@ -32,10 +32,10 @@ Destroy given button.
 ---
 ## `drawButton(ctx, button)`
 
-Draw the givent button.
+Draw the given button.
 
 **Arguments:**
-- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The context of the canvas.
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The canvas context.
 - `button` *[Button](#Button)* The button to draw.
 
 **Return:** *Void*
@@ -90,4 +90,4 @@ Button extends [Clickable](Clickable#Clickable)
 - `textColor` is the color of the text.
 - `font` is the font name that used to write text.
 
-Only define `color` OR `image`. If both are defined, the image will be priorised.
+Only define `color` OR `image`. If both are defined, the image will be prioritized.
