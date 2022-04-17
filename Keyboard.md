@@ -1,9 +1,9 @@
-The engine provide a simple but powered keyboard managment system.
+The engine provide a simple but powerful keyboard managment system.
 
 ---
 # Usage
 
-In this example, if player press F11 key, the game switches to full screen:
+In this example, if the player press F11 key, the game switches to full screen:
 ```typescript
 import { getKeyboard, setFullScreen } from "./r-row";
 
