@@ -1,4 +1,4 @@
-The Engine provide a stages system.
+The Engine provide stages system.
 
 Stages are like scenes on cinema. Each scene can be used to seperate each level/menu on independant structures.
 
@@ -7,7 +7,7 @@ Stages are like scenes on cinema. Each scene can be used to seperate each level/
 
 ## Stage creation
 
-Although no structure is imposed for writing your stages, we recommand to create a `stages` folder in `/src/scripts/`.
+Although no structure is imposed to write your stages, we recommand to create a `stages` folder in `/src/scripts/`.
 
 Now, we will create a demo stage:
 
@@ -146,12 +146,12 @@ Arguments:
 }
 ```
 
-The `load` function is the first function to be executed by engine on loading stage. It used for stage initialisation. It can receive data from previous stage with the `data` parameter.
+The `load` function is the first function to be executed on loading stage. It is used for stage initialisation. It can receive data from previous stage with the `data` parameter.
 
 The `update` function is executed by engine each frame if the stage is loaded. The `dt` (delta time) represents the time (in ms) elapsed since the previous frame. It contain the code to update the stage state.
 
-The `draw` function is exectued by engine each frame after the `update` function. The `ctx` (game context) represents the draw context that used for drawing on canvas.
+The `draw` function is executed by engine each frame after the `update` function. The `ctx` (game context) represents the draw context that is used for draw on canvas.
 
 The `drawUI` function is the same as the `draw` function, but `drawUI` is executed after `draw` and all elements drawn there will be drawn above the `draw` function.
 
-The `clean`function is executed by engine when exit stage. This function used to clean memory before exit the stage.
+The `clean`function is executed by the engine when exiting the stage. This function is used to clean memory before leaving the stage.
