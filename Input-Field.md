@@ -18,7 +18,7 @@ Create and display an input field.
 
 Destroy the field.
 
-**DON'T FORGET USE THIS FUNCTION FOR EACH INPUT CREATED!**
+**DON'T FORGET TO USE THIS FUNCTION FOR EACH INPUT CREATED!**
 
 **Arguments:**
 - `inputFields` *[InputField](#InputField)* The field to be destroyed.
@@ -47,7 +47,7 @@ Destroy the field.
 ```
 - `position` is the left and top position of the field.
 - `type` is the type CSS attribute of the field.
-- `placeholder` is the placholder field.
+- `placeholder` is the placeholder field.
 - `style` is the CSS Style properties of the field.
 - `input` is the input field DOM element.
 - `witdh` is the width size of the field.
