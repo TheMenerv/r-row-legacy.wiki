@@ -59,6 +59,15 @@ Play the given sound.
 **Return:** *Void*
 
 ---
+## `setVolume(sound, volume)`
+
+Adjust the sound's volume.
+
+**Arguments:**
+- `sound` *[Sound](#Sound)*
+- `volume` *[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* `0` is sound off, `1` is full volume.
+
+---
 ## `stopAllSounds()`
 
 Stop all playing sounds __without__ maintaining the time position of the playback.
