@@ -38,6 +38,7 @@ Now the folder `/dist`contain the production sources you can upload on your prod
   - [Sound](Sound)
   - [Sprite](Sprite)
   - [Sprite Sheet](Sprite-Sheet)
+  - [Tile Set](Tile-Set)
 - [Random](Random)
 - UI
   - [Button](Button)
