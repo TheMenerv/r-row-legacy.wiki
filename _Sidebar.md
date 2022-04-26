@@ -15,6 +15,7 @@
   - [Sound](Sound)
   - [Sprite](Sprite)
   - [Sprite Sheet](Sprite-Sheet)
+  - [Tile Set](Tile-Set)
 - [Random](Random)
 - UI
   - [Button](Button)
