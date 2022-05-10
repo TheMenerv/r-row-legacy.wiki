@@ -26,6 +26,7 @@
 - [Text](Text)
 - Utils
   - [Logger](Logger)
+  - [Math](Math)
 
 
 [Credits](Credits)
