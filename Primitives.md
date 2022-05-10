@@ -45,8 +45,8 @@ drawLineVector(
 
 **Arguments:**
 - `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context
-- `v1` *[number](#Vector2)* The Vector2 position in pixel of point A
-- `v2` *[number](#Vector2)* The Vector2 position in pixel of point B
+- `v1` *[Vector2](#Vector2)* The Vector2 position in pixel of point A
+- `v2` *[Vector2](#Vector2)* The Vector2 position in pixel of point B
 
 ---
 # Rounded Rectangle
