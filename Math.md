@@ -28,8 +28,8 @@ Calculate distance between two point
 
 ```typescript
 distancePoint(
-  v1: number,
-  v2: number,
+  v1: Vector2,
+  v2: Vector2,
 )
 ```
 
