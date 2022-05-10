@@ -44,6 +44,10 @@ distancePoint(
 
 Normalize given vector.
 
+```typescript
+normalizeVector2(v: Vector2)
+```
+
 **Arguments:**
 - `v` *[Vector2](#Vector2)* The Vector2
 
@@ -53,6 +57,10 @@ Normalize given vector.
 ## `radian(a)`
 
 Convert degree angle into radian angle.
+
+```typescript
+radian(angle: number)
+```
 
 **Arguments:**
 - `a` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* Angle to convert in degree
