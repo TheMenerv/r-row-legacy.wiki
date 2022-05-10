@@ -27,7 +27,7 @@ distancePoint(
 Calculate distance between two point
 
 ```typescript
-distancePoint(
+distanceVector2(
   v1: Vector2,
   v2: Vector2,
 )
