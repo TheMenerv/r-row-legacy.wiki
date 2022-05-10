@@ -12,6 +12,43 @@ Vector2 is a data structure that contain two number value.
 ```
 
 ---
+# Line
+
+Draw a line.
+
+```typescript
+drawLinePoint(
+  ctx: CanvasRenderingContext2D,
+  x1: number,
+  y1: number,
+  x2: number,
+  y2: number
+)
+```
+
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context
+- `x1` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position in pixel of point A
+- `y1` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position in pixel of point A
+- `x2` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position in pixel of point B
+- `y2` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position in pixel of point B
+
+**OR**
+
+```typescript
+drawLineVector(
+  ctx: CanvasRenderingContext2D,
+  v1: Vector2,
+  v2: Vector2
+)
+```
+
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context
+- `v1` *[number](#Vector2)* The Vector2 position in pixel of point A
+- `v2` *[number](#Vector2)* The Vector2 position in pixel of point B
+
+---
 # Rounded Rectangle
 
 Draw a rounded rectangle.
