@@ -51,6 +51,7 @@ Now the folder `/dist`contain the production sources you can upload on your prod
 - [Text](Text)
 - Utils
   - [Logger](Logger)
+  - [Math](Math)
 
 
 [Credits](Credits)
