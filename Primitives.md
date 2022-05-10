@@ -1,18 +1,47 @@
 The engine provide a primitive.
 
-# Vector2
+# Functions definition
 
-Vector2 is a data structure that contain two number value.
+## Circle
+
+Draw a circle.
 
 ```typescript
-{
+rawCirclePoint(
+  ctx: CanvasRenderingContext2D,
   x: number,
-  y: number
-}
+  y: number,
+  radius: number
+)
 ```
 
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context
+- `x` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position in pixel of the circle center point
+- `y` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position in pixel of the circle center point
+- `r` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The radius in pixel of the circle
+
+**Return:** *Void*
+
+**OR**
+
+```typescript
+rawCirclePoint(
+  ctx: CanvasRenderingContext2D,
+  v: Vector2,
+  radius: number
+)
+```
+
+**Arguments:**
+- `ctx` *[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)* The draw context
+- `v` *[Vector2](#Vector2)* The vector position in pixel of the circle center point
+- `r` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The radius in pixel of the circle
+
+**Return:** *Void*
+
 ---
-# Line
+## Line
 
 Draw a line.
 
@@ -33,6 +62,8 @@ drawLinePoint(
 - `x2` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The left position in pixel of point B
 - `y2` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* The top position in pixel of point B
 
+**Return:** *Void*
+
 **OR**
 
 ```typescript
@@ -48,8 +79,10 @@ drawLineVector(
 - `v1` *[Vector2](#Vector2)* The Vector2 position in pixel of point A
 - `v2` *[Vector2](#Vector2)* The Vector2 position in pixel of point B
 
+**Return:** *Void*
+
 ---
-# Rounded Rectangle
+## Rounded Rectangle
 
 Draw a rounded rectangle.
 
@@ -77,3 +110,20 @@ drawRoundedRect(
 - `radius` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* (default is `5`) The rounded radius in pixel
 - `stroke` *[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)* (default is empty string) Thestroke color
 - `lineWidth` *[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)* (default is `1`) The line width in pixel
+
+**Return:** *Void*
+
+---
+
+# Types definition
+
+## Vector2
+
+Vector2 is a data structure that contain two number value.
+
+```typescript
+{
+  x: number,
+  y: number
+}
+```
