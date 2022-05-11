@@ -6,4 +6,4 @@
 
 You can start with [Get Started](Get-Started) page.
 
-I offer support in French on (https://menerv.net/forums/support-tiny-world.7/)[my website]
+I offer support in French on [my website](https://menerv.net/forums/support-tiny-world.7/).
