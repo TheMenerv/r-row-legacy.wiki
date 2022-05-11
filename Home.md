@@ -5,3 +5,5 @@
 **Sorry for my bad english, if you want to help me to improve the overall quality of the documentation, please contact me to mail(at)menerv.net Thank you very much!**
 
 You can start with [Get Started](Get-Started) page.
+
+I offer support in French on (my website)[https://menerv.net/forums/support-tiny-world.7/]
