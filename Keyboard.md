@@ -14,7 +14,7 @@ if (KB.state["F11"] === "new_down") {
 ```
 
 ---
-# Funtions definition
+# Functions definition
 
 ## `getKeyboard()`
 
@@ -29,13 +29,11 @@ Get the keyboard object.
 
 ```typescript
 {
-  _state: Record<string, "up" | "down">;
   state: Record<string, "up" | "new_up" | "down" | "new_down">;
   keyDown: Record<string, boolean>;
   keyUp: Record<string, boolean>;
 }
 ```
-- `_state` is a private field, don't use it.
 - `state` is a collection of keys with state `up` for key up, `down` for key down, `new_down` for key just pressed at this frame and `new_up` for key just released at this frame.
 - `keyDown` is a collection of keys and for each key, is `true` if the key is pressed.
 - `keyUp` is a collection of keys and for each key, is `true` if the key is not pressed.
