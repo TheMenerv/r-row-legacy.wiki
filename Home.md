@@ -1,5 +1,7 @@
 # Welcome to the r-row documentation.
 
+**/!\ BREAKING CHANGE FROM VERSION 1.0.x AND 1.1.x TO VERSION 1.2.x /!\**
+
 **This documentation is being written...**
 
 **Sorry for my bad english, if you want to help me to improve the overall quality of the documentation, please contact me to mail(at)menerv.net Thank you very much!**
