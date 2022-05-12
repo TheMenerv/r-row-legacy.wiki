@@ -34,6 +34,7 @@ Now the folder `/dist`contain the production sources you can upload on your prod
 - Devices
   - [Keyboard](Keyboard)
   - [Mouse](Mouse)
+  - [Touch](Touch)
 - [Stages](Stages)
 - Assets
   - [Store](Store)
