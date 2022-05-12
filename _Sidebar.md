@@ -9,6 +9,7 @@
 - Devices
   - [Keyboard](Keyboard)
   - [Mouse](Mouse)
+  - [Touch](Touch)
 - [Stages](Stages)
 - Assets
   - [Store](Store)
