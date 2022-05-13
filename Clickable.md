@@ -1,5 +1,8 @@
 Clicakble is an object to be attached on a game object. It will add it to a clickable functionnality like a button.
 
+**/!\\ WARNING: BREAKING CHANGE /!\\**
+- 1.2.x
+
 ---
 # Functions definition
 
