@@ -1,5 +1,8 @@
 The engine provide a simple but powerful mouse managment system.
 
+**/!\\ WARNING: BREAKING CHANGE /!\\**
+- 1.2.x
+
 ---
 # Functions definition
 
