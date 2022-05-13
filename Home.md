@@ -8,4 +8,4 @@
 
 You can start with [Get Started](Get-Started) page.
 
-I offer support in French on [my website](https://menerv.net/forums/support-tiny-world.7/).
+I offer support in French on [my website](https://menerv.net/forums/support-du-moteur.24/).
