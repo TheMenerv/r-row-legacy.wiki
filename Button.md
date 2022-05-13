@@ -1,3 +1,6 @@
+**/!\\ WARNING: BREAKING CHANGE /!\\**
+- 1.2.x
+
 # Functions definition
 
 ## `createButton(name, x, y, text)`
