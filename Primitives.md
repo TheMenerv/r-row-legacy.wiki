@@ -7,7 +7,7 @@ The engine provide a primitive.
 Draw a circle.
 
 ```typescript
-rawCirclePoint(
+drawCirclePoint(
   ctx: CanvasRenderingContext2D,
   x: number,
   y: number,
@@ -26,7 +26,7 @@ rawCirclePoint(
 **OR**
 
 ```typescript
-rawCirclePoint(
+drawCirclePoint(
   ctx: CanvasRenderingContext2D,
   v: Vector2,
   radius: number
