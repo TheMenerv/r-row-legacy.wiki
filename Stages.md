@@ -2,6 +2,9 @@ The Engine provide stages system.
 
 Stages are like scenes on cinema. Each scene can be used to seperate each level/menu on independant structures.
 
+**/!\\ WARNING: BREAKING CHANGE /!\\**
+- 1.2.6
+
 ---
 # Usage
 
