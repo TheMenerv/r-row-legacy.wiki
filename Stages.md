@@ -115,18 +115,18 @@ Switch to the stage.
 Arguments:
 - `name`: *string*
   The stage's name to be loaded.
-- `params?`: *any[]*
+- `params?`: *any*
   The facultative parameters to transfer data from previous stage to the next stage.
 
 **Return:** *Void*
 
 ---
-## `poptage(name)`
+## `popStage(name)`
 
 Switch to the previous stage.
 
 Arguments:
-- `data?`: *Record<string, any>*
+- `data?`: *any*
   The facultative data to transfer from previous stage to the new stage.
 
 **Return:** *Void*
@@ -138,7 +138,7 @@ Arguments:
 
 ```typescript
 {
-  load: (data?: Record<string, any>) => void;
+  load: (data?: any) => void;
   update: (dt: number) => void;
   draw: (ctx: CanvasRenderingContext2D) => void;
   drawUI: (ctx: CanvasRenderingContext2D) => void;
