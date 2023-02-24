@@ -1,7 +1,9 @@
 # Welcome to the r-row documentation.
 
 **/!\\ BREAKING CHANGE FROM VERSION 1.0.x AND 1.1.x TO VERSION 1.2.x /!\\**
+
 **/!\\ BREAKING CHANGE FROM VERSION 1.2.5 AND 1.1.x TO VERSION 1.2.6 /!\\**
+
 
 **This documentation is being written...**
 
