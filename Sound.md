@@ -17,7 +17,7 @@ Create a sound.
 ---
 ## `getSound(sound)`
 
-Get the sound by his name.
+Get the sound by his name or undefined if the sound doesn't exist.
 
 **Return:** [Sound](#Sound)
 
