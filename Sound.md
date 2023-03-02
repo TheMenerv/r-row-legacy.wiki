@@ -15,6 +15,13 @@ Create a sound.
 **Return:** [Sound](#Sound)
 
 ---
+## `getSournd(sound)`
+
+Get the sound by his name.
+
+**Return:** [Sound](#Sound)
+
+---
 ## `destroyAllSounds()`
 
 Remove all sounds in memory. The removed sounds must be reloaded to be played.
