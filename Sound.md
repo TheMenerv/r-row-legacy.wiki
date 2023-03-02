@@ -10,12 +10,12 @@ Create a sound.
 **Arguments:**
 - `name` *string* The name of the sound.
 - `sound` *string* The name of the loaded sound in the store.
-- `looped` *bollean* Loop the sound if `true` (`false` by default).
+- `looped` *boolean* Loop the sound if `true` (`false` by default).
 
 **Return:** [Sound](#Sound)
 
 ---
-## `getSournd(sound)`
+## `getSound(sound)`
 
 Get the sound by his name.
 
